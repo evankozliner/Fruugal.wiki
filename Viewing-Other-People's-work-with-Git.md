@@ -19,6 +19,9 @@ Test features, run unit test, read through the code etc.
 Be sure to be specific!
 
 ###5. When everything is working, merge their pull request or wait for more of your peers to review
+
+If you want to merge a pull request there will be a green button on the pull request page on Github.
+
 Don't forget to go back to the branch you were working on:
 
 `git checkout branch-you-were-working-on-previously`
