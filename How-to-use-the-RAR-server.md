@@ -2,6 +2,8 @@
 
 Basically we'll be using *another* separate server (I know). This is necessary because going forward because we want 2 clusters: One that is updating live, and another that is serving request, and we want to periodically switch them. This also simplifies the front-ends job because you will simply be making a request with the ticker and company short name. Also see [the README in the rar_orchestrator directory for specific RAR commands](https://github.com/evankozliner/Fruugal/tree/RAR-addition/rar_orchestrator).
 
+You may run into issues running the server because you don't have the packages needed to run it installed. You'll probably need to do a `pip install flask` at the very least.
+
 `cd rar_orchestrator`
 
 `python rar_live_server.py`
