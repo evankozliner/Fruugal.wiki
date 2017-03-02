@@ -4,6 +4,8 @@ Basically we'll be using *another* separate server (I know). This is necessary b
 
 You may run into issues running the server because you don't have the packages needed to run it installed. You'll probably need to do a `pip install flask` at the very least.
 
+Descriptions still need filled into the RAR server. I'll handle that later. Also it returns emotions and published date.
+
 `cd rar_orchestrator`
 
 `python rar_live_server.py`
