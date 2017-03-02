@@ -1,6 +1,6 @@
 #How to make requests to the RAR cluster
 
-Basically we'll be using *another* separate server (I know). This is necessary because going forward because we want 2 clusters: One that is updating live, and another that is serving request, and we want to periodically switch them. This also simplifies the front-ends job because you will simply be making a request with the ticker and company short name.
+Basically we'll be using *another* separate server (I know). This is necessary because going forward because we want 2 clusters: One that is updating live, and another that is serving request, and we want to periodically switch them. This also simplifies the front-ends job because you will simply be making a request with the ticker and company short name. Also see [the README in the rar_orchestrator directory for specific RAR commands](https://github.com/evankozliner/Fruugal/wiki/How-to-use-the-RAR-server).
 
 `cd rar_orchestrator`
 
